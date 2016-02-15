@@ -10,5 +10,3 @@ Podeu trobar informació sobre GenApp a:
 
 
 * * *
-
-[[project_admins]] 
